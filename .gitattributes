@@ -1,0 +1,9 @@
+* text=auto eol=lf
+node_modules/
+.gitattributes
+.vscode/
+
+# build output
+dist/
+build/
+out/
